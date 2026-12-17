@@ -1,0 +1,94 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="08Gwr1tpZzWlrd-1T_Jg">
+    <mxGraphModel dx="1704" dy="936" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="230" y="80" as="geometry" />
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Старт" vertex="1">
+          <mxGeometry height="30" width="60" x="260" y="95" as="geometry" />
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-3" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="150" />
+            </Array>
+            <mxPoint x="290" y="190" as="sourcePoint" />
+            <mxPoint x="290" y="150" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="230" x="175" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-7" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Вводим a1, b1 , h1 и ввод a2, b2. h2" vertex="1">
+          <mxGeometry height="35" width="230" x="175" y="222.5" as="geometry" />
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="230" x="175" y="330" as="geometry" />
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-9" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="274" />
+            </Array>
+            <mxPoint x="290" y="314" as="sourcePoint" />
+            <mxPoint x="290" y="274" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-10" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="P1 = Perimetr(a1,b1,h1)&lt;br&gt;P2 = Perimetr(a2,b2,h2" vertex="1">
+          <mxGeometry height="30" width="240" x="170" y="345" as="geometry" />
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-11" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="410" />
+            </Array>
+            <mxPoint x="290" y="450" as="sourcePoint" />
+            <mxPoint x="290" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-12" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="230" x="180" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="S =&amp;nbsp; P1+ P2" vertex="1">
+          <mxGeometry height="30" width="110" x="235" y="475" as="geometry" />
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-14" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="530" />
+            </Array>
+            <mxPoint x="290" y="570" as="sourcePoint" />
+            <mxPoint x="290" y="530" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-15" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="230" x="175" y="585" as="geometry" />
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-16" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Выводим S" vertex="1">
+          <mxGeometry height="30" width="140" x="220" y="600" as="geometry" />
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-17" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="290" y="660" />
+            </Array>
+            <mxPoint x="290" y="700" as="sourcePoint" />
+            <mxPoint x="290" y="660" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-18" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="230" y="710" as="geometry" />
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-19" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Конец" vertex="1">
+          <mxGeometry height="30" width="60" x="260" y="726" as="geometry" />
+        </mxCell>
+        <mxCell id="T1SjLe5SUDWBEcggNHAj-20" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Функция Perimetr(a, b, h):&lt;br&gt;&amp;nbsp;c = sqrt(h*h + ((a-b)/2)*((a-b)/2)) &lt;br&gt;&amp;nbsp;P = a + b + 2*c &lt;br&gt;&amp;nbsp;Вернуть P" vertex="1">
+          <mxGeometry height="70" width="340" x="30" y="820" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
