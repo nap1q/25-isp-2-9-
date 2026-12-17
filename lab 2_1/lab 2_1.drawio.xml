@@ -1,0 +1,188 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mxfile host="app.diagrams.net">
+  <diagram name="Страница-1" id="Bd6YarzBeDT_UWCTCnyC">
+    <mxGraphModel dx="1178" dy="1817" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="VI1SiCWRFitks9M6TYaB-1" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="120" x="210" y="-1140" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-2" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Начало" vertex="1">
+          <mxGeometry height="30" width="60" x="240" y="-1125" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-3" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="270" y="-1030" as="sourcePoint" />
+            <mxPoint x="270" y="-1070" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="206" x="167" y="-1020" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-5" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Вводим номер месяца" vertex="1">
+          <mxGeometry height="30" width="183" x="178.5" y="-1005" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-6" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="270" y="-910" as="sourcePoint" />
+            <mxPoint x="270" y="-950" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-8" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="206" x="167" y="-900" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-9" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Ввод числа - month" vertex="1">
+          <mxGeometry height="30" width="160" x="190" y="-885" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-10" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="270" y="-780" as="sourcePoint" />
+            <mxPoint x="270" y="-820" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-11" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="206" x="167" y="-770" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-12" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="month это целое число?" vertex="1">
+          <mxGeometry height="30" width="160" x="190" y="-755" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-14" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="391" y="-740" as="sourcePoint" />
+            <mxPoint x="437" y="-740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-15" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="60" x="384" y="-770" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-17" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="206" x="460" y="-770" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-18" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Выводиться ошибка, так как введено не число" vertex="1">
+          <mxGeometry height="30" width="183" x="471.5" y="-755" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-19" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="270" y="-660" as="sourcePoint" />
+            <mxPoint x="270" y="-700" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-20" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="206" x="167" y="-650" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-23" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="1&amp;nbsp;≤ month&amp;nbsp;≤ 12" vertex="1">
+          <mxGeometry height="30" width="183" x="177" y="-635" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-25" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="391" y="-610" as="sourcePoint" />
+            <mxPoint x="437" y="-610" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-26" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Нет" vertex="1">
+          <mxGeometry height="30" width="60" x="384" y="-640" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-28" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="206" x="460" y="-650" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-29" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Выводиться ошибка, так как число недопустимое" vertex="1">
+          <mxGeometry height="40" width="191.5" x="468" y="-640" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-30" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="268.5" y="-530" as="sourcePoint" />
+            <mxPoint x="268.5" y="-570" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-32" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="206" x="165.5" y="-510" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-33" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="month = 1,2,12?" vertex="1">
+          <mxGeometry height="30" width="171.5" x="178.5" y="-495" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-34" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="206" x="167" y="-390" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-35" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="264.25" y="-280" as="sourcePoint" />
+            <mxPoint x="264.25" y="-320" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-36" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="3&amp;nbsp;≤ month&amp;nbsp;≤ 5?" vertex="1">
+          <mxGeometry height="30" width="160" x="190" y="-375" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="206" x="167" y="-270" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-39" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="6&amp;nbsp;≤ month&amp;nbsp;≤ 8?" vertex="1">
+          <mxGeometry height="30" width="150" x="200" y="-255" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-40" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="264.25" y="-400" as="sourcePoint" />
+            <mxPoint x="264.25" y="-440" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-41" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="264.25" y="-160" as="sourcePoint" />
+            <mxPoint x="264.25" y="-200" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-42" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Season = Осень" vertex="1">
+          <mxGeometry height="30" width="130" x="200" y="-160" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-43" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="264.25" y="-100" as="sourcePoint" />
+            <mxPoint x="264.25" y="-140" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-45" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="206" x="162" y="-90" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-46" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Выводиться, что месяц N это Осень" vertex="1">
+          <mxGeometry height="30" width="206" x="162" y="-75" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-48" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="391" y="-480" as="sourcePoint" />
+            <mxPoint x="437" y="-480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-49" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="391" y="-360" as="sourcePoint" />
+            <mxPoint x="437" y="-360" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-51" edge="1" parent="1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="398" y="-240" as="sourcePoint" />
+            <mxPoint x="444" y="-240" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-52" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="206" x="468" y="-510" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-53" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Выводиться что месяц N это Зима" vertex="1">
+          <mxGeometry height="30" width="171.5" x="490" y="-495" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-54" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="206" x="468" y="-390" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-55" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Выводиться, что месяц N Весна" vertex="1">
+          <mxGeometry height="30" width="183" x="476.5" y="-375" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-57" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;" value="" vertex="1">
+          <mxGeometry height="60" width="206" x="471.5" y="-270" as="geometry" />
+        </mxCell>
+        <mxCell id="VI1SiCWRFitks9M6TYaB-58" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="Выводиться, что месяц N Лето" vertex="1">
+          <mxGeometry height="30" width="191.5" x="482.5" y="-255" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
