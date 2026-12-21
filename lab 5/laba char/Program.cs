@@ -1,9 +1,3 @@
-﻿using System;
-
-class Program
-{
-    static void Main()
-    {
         string txt = "А это пшеница, которая в темном " +
                      "чулане хранится, " +
                      "в доме, который построил";
@@ -17,5 +11,3 @@ class Program
         {
             Console.WriteLine($"Ws[{i}] = \"{Ws[i]}\"");
         }
-    }
-}
