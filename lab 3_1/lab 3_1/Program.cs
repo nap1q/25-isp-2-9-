@@ -1,9 +1,4 @@
-﻿using System;
 
-class Program
-{
-    static void Main()
-    {
         Console.Write("Введите вещественное число A: ");
         double A = double.Parse(Console.ReadLine());
 
@@ -20,5 +15,3 @@ class Program
         }
 
         Console.WriteLine($"A^N = {result}");
-    }
-}
