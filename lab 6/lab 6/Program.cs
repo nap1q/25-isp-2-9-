@@ -1,14 +1,10 @@
-    static double Perimetr(double a, double b, double h)
-    {
+        double Perimetr(double a, double b, double h)
         double c = Math.Sqrt(h * h + Math.Pow((a - b) / 2, 2));
 
         double P = a + b + 2 * c;
 
         return P;
-    }
 
-    static void Main()
-    {
         Console.WriteLine("Трапеция 1:");
         Console.Write("Основание a1 = ");
         double a1 = double.Parse(Console.ReadLine());
