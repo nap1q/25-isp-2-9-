@@ -1,10 +1,3 @@
-﻿using System;
-
-class Program
-{
-    static void Main()
-    {
-    
         string[] binaryArray = { "101", "1100", "1111", "10010", "11011" };
         int addend = Convert.ToInt32("1010", 2);
 
@@ -22,5 +15,4 @@ class Program
 
             Console.WriteLine($"{binaryArray[i],-20} {value,-18} {result,-20} {resultBinary}");
         }
-    }
-}
+    
