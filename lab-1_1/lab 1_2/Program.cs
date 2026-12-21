@@ -1,9 +1,3 @@
-﻿using System;
-
-namespace Variant10
-{
-    class Program
-    {
         static void Main(string[] args)
         {
             const double b = 1.3;
@@ -21,5 +15,3 @@ namespace Variant10
             Console.WriteLine($"y  = {y:F6}");
             Console.ReadKey();
         }
-    }
-}
