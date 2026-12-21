@@ -1,9 +1,3 @@
-﻿using System;
-
-class Program
-{
-    static void Main()
-    {
         Console.Write("Введите N: ");
         int N = int.Parse(Console.ReadLine());
 
@@ -17,5 +11,3 @@ class Program
         }
 
         Console.WriteLine($"Сумма квадратов чисел от 1 до {N} = {S}");
-    }
-}
