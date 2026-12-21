@@ -1,10 +1,4 @@
-﻿using System;
 
-class Program
-{
-    static void Main()
-    {
-        //Вариант 1
         double a = -3, b = 3.5;
         Console.WriteLine($"Вариант 1: a={a}, b={b}");
         Process(ref a, ref b);
@@ -35,5 +29,3 @@ class Program
             a = 0;
             b = 0;
         }
-    }
-}
