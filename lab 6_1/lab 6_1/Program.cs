@@ -1,10 +1,5 @@
-﻿using System;
-using MatrixLib;
+﻿using MatrixLib;
 
-class Program
-{
-    static void Main()
-    {
         Console.Write("Введите количество строк n: ");
         int n = int.Parse(Console.ReadLine());
 
@@ -47,5 +42,3 @@ class Program
         {
             Console.WriteLine($"  {vector[i]}");
         }
-    }
-}
