@@ -1,12 +1,3 @@
-﻿using System;
-using System.Globalization;
-
-namespace DishwasherScheduler
-{
-    class Program
-    {
-        static void Main(string[] args)
-        {
             Console.OutputEncoding = System.Text.Encoding.UTF8;
             Console.WriteLine("Проверка типа данных");
             Console.WriteLine("Введите значение для проверки (формат ЧЧ:ММ:СС):");
@@ -81,7 +72,3 @@ namespace DishwasherScheduler
                 {
                     Console.WriteLine("Ошибка! Введите неотрицательное целое число.");
                 }
-            }
-        }
-    }
-}
