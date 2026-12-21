@@ -1,10 +1,4 @@
-﻿using System;
-
-namespace TriangleApp
-{
-    class Program
-    {
-        static void Main(string[] args)
+﻿        static void Main(string[] args)
         {
             Triangle triangle = new Triangle(3, 4);
             triangle.Print();
