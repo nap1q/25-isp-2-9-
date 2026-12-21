@@ -1,10 +1,4 @@
 ﻿//Вариант 11 средний уровень
-using System;
-
-class Program
-{
-    static void Main()
-    {
         Console.Write("Введите стоимость покупки: ");
         double cost = double.Parse(Console.ReadLine());
         double endcost = cost;
@@ -23,5 +17,3 @@ class Program
         {
             Console.WriteLine($"Без скидки. Стоимость: {endcost} грн");
         }
-    }
-}
