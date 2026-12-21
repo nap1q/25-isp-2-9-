@@ -1,7 +1,3 @@
-﻿using System;
-
-class Program
-{
     static double Perimetr(double a, double b, double h)
     {
         double c = Math.Sqrt(h * h + Math.Pow((a - b) / 2, 2));
@@ -37,5 +33,3 @@ class Program
         Console.WriteLine($"\nПериметр трапеции 1: {P1:F2}");
         Console.WriteLine($"Периметр трапеции 2: {P2:F2}");
         Console.WriteLine($"Сумма периметров: {S:F2}");
-    }
-}
