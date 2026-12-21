@@ -1,9 +1,4 @@
-﻿using System;
 
-class Program
-{
-    static void Main()
-    {
         Console.Write("Введите x: ");
         double x = double.Parse(Console.ReadLine());
 
@@ -19,5 +14,3 @@ class Program
             S = S + a;
         }
         Console.WriteLine($"Сумма {n} членов ряда = {S}");
-    }
-}
