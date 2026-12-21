@@ -1,9 +1,4 @@
 ﻿//Вариант 26,высокий
-
-class Program
-{
-    static void Main()
-    {
         int N = 5, M = 6;
         int[,] mas = new int[N, M];
 
@@ -71,6 +66,3 @@ class Program
                 Console.Write($"{mas[i, j]} ");
             }
             Console.WriteLine();
-        }
-    }
-}
