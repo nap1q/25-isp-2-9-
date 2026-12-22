@@ -1,5 +1,3 @@
-        static void Main(string[] args)
-        {
             const double b = 1.3;
             Console.Write("Введите значение x: ");
             double x = double.Parse(Console.ReadLine());
@@ -13,5 +11,3 @@
             Console.WriteLine($"a  = {a:F6}");
             Console.WriteLine($"c  = {c:F6}");
             Console.WriteLine($"y  = {y:F6}");
-            Console.ReadKey();
-        }
