@@ -1,5 +1,3 @@
-       Console.OutputEncoding = System.Text.Encoding.UTF8;
-
         Console.Write("Введите значение (ЧЧ:ММ:СС): ");
         string s = Console.ReadLine();
         Console.WriteLine(DateTime.TryParse(s, out _) ? "Это время." : "Это НЕ время.");
