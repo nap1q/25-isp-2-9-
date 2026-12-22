@@ -1,44 +1,17 @@
-﻿using MatrixLib;
+using MyLibrary;
 
-        Console.Write("Введите количество строк n: ");
-        int n = int.Parse(Console.ReadLine());
+Random random = new Random();
+int[,] mas = new int[5, 8];
 
-        Console.Write("Введите количество столбцов m: ");
-        int m = int.Parse(Console.ReadLine());
+for (int i = 0; i < mas.GetLength(0); i++)
+{
+    for (int j = 0; j < mas.GetLength(1); j++)
+    {
+        mas[i, j] = random.Next(-20, 21);
+        Console.Write($"{mas[i, j], 6} ");
+    }
+    Console.WriteLine();
+}
 
-        Random rand = new Random();
-
-        int[,] matrix = new int[n, m];
-        for (int i = 0; i < n; i++)
-        {
-            for (int j = 0; j < m; j++)
-            {
-                matrix[i, j] = rand.Next(-20, 21);
-            }
-        }
-
-        Console.WriteLine("\nСгенерированная матрица:");
-        for (int i = 0; i < n; i++)
-        {
-            for (int j = 0; j < m; j++)
-            {
-                Console.Write(matrix[i, j] + "\t");
-            }
-            Console.WriteLine();
-        }
-
-        Console.WriteLine("\nСуммы по столбцам:");
-        for (int j = 0; j < m; j++)
-        {
-            int s = 0;
-            for (int i = 0; i < n; i++) s += matrix[i, j];
-            Console.Write($"  столбец[{j}] = {s}\n");
-        }
-
-        int[] vector = MatrixOperations.GetColumnWithMinSum(matrix);
-
-        Console.WriteLine("\nВектор (столбец с минимальной суммой):");
-        for (int i = 0; i < vector.Length; i++)
-        {
-            Console.WriteLine($"  {vector[i]}");
-        }
+int[] vector = OurClassLibrary.GetColumnWithMinSum(mas);
+Console.WriteLine($"\nВектор: {string.Join(" ", vector)}");
