@@ -4,9 +4,6 @@ static double Perimetr(double a, double b, double h)
     double P = a + b + 2 * c;
     return P;
 }
-
-static void Main()
-{
     Console.WriteLine("Трапеция 1:");
     Console.Write("Основание a1 = ");
     double a1 = double.Parse(Console.ReadLine());
@@ -30,4 +27,3 @@ static void Main()
     Console.WriteLine($"\nПериметр трапеции 1: {P1:F2}");
     Console.WriteLine($"Периметр трапеции 2: {P2:F2}");
     Console.WriteLine($"Сумма периметров: {S:F2}");
-}
