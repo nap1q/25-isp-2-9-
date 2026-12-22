@@ -1,4 +1,4 @@
-using MyLibrary;
+using MatrixLib;
 
 Random random = new Random();
 int[,] mas = new int[5, 8];
