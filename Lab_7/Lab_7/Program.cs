@@ -1,38 +1,16 @@
-﻿Film[] films = new Film[5];
+System.String[] authors = { "Толстой", "Достоевский", "Чехов", "Пушкин", "Гоголь" };
+int[] pages = { 1200, 800, 300, 250, 450 };
+int[] editions = { 50000, 30000, 100000, 200000, 75000 };
+int[] years = { 1869, 1880, 1904, 1833, 1842 };
 
-for (int i = 0; i < films.Length; i++)
+for (int i = 0; i < authors.Length; i++)
 {
-    Console.Write("Введите название фильма: ");
-    films[i].title = Console.ReadLine()!;
-    Console.Write("Введите час начала сеанса (0-23): ");
-    films[i].sessionHour = int.Parse(Console.ReadLine()!);
-    Console.Write("Введите продолжительность сеанса (минуты): ");
-    films[i].duration = int.Parse(Console.ReadLine()!);
-    Console.Write("Введите жанр: ");
-    films[i].genre = Console.ReadLine()!;
-    Console.Write("Введите бюджет: ");
-    films[i].budget = int.Parse(Console.ReadLine()!);
-    Console.WriteLine();
-}
-for (int i = 0; i < films.Length; i++)
-{
-    if (films[i].sessionHour > 18 && films[i].duration > 100)
+    if (pages[i] > 150)
     {
-        films[i].Print();
-    }
-}
-
-struct Film
-{
-    public string title;
-    public int sessionHour;
-    public int duration;
-    public string genre;
-    public int budget;
-
-    public void Print()
-    {
-        Console.WriteLine($"Название: {title}, Время сеанса: {sessionHour}:00, " +
-                          $"Продолжительность: {duration} мин, Жанр: {genre}, Бюджет: {budget}");
+        System.Console.WriteLine("Автор: " + authors[i]);
+        System.Console.WriteLine("Количество страниц: " + pages[i]);
+        System.Console.WriteLine("Тираж: " + editions[i]);
+        System.Console.WriteLine("Год издания: " + years[i]);
+        System.Console.WriteLine();
     }
 }
