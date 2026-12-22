@@ -12,7 +12,6 @@
 
             Console.ReadKey();
         }
-    }
 
     class Triangle
     {
